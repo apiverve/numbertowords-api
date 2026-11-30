@@ -35,7 +35,10 @@ require 'apiverve_numbertowords'
 client = APIVerve::Numbertowords::Client.new(api_key: "YOUR_API_KEY")
 
 # Make a request
-response = client.execute({ number: 975.07 })
+response = client.execute({
+  number: 975.07,
+  currency: "USD"
+})
 
 # Print the response
 puts response
@@ -46,7 +49,7 @@ puts response
 
 ```ruby
 begin
-  response = client.execute({ number: 975.07 })
+  response = client.execute({ number: 975.07, currency: "USD" })
   puts response["data"]
 rescue APIVerve::Numbertowords::ValidationError => e
   puts "Validation error: #{e.errors.join(', ')}"

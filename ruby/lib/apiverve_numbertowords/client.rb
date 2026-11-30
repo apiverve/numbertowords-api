@@ -10,7 +10,7 @@ module APIVerve
     #
     # @example Basic usage
     #   client = APIVerve::Numbertowords::Client.new(api_key: "your_api_key")
-    #   response = client.execute({ number: 975.07 })
+    #   response = client.execute({ number: 975.07, currency: "USD" })
     #   puts response
     #
     # @see https://apiverve.com/marketplace/numbertowords?utm_source=ruby&utm_medium=referral&utm_content=readme
@@ -19,7 +19,7 @@ module APIVerve
       DEFAULT_TIMEOUT = 30
 
       # Validation rules for parameters
-      VALIDATION_RULES = { 'number' => { type: 'number', required: true } }
+      VALIDATION_RULES = { 'number' => { type: 'number', required: true }, 'currency' => { type: 'string', required: false } }
 
       # Format validation patterns
       FORMAT_PATTERNS = {
