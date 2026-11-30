@@ -111,12 +111,15 @@ class NumbertowordsDataAfterdecimal {
 
 class NumbertowordsRequest {
   double number;
+  String? currency;
 
   NumbertowordsRequest({
     required this.number,
+    this.currency,
   });
 
   Map<String, dynamic> toJson() => {
       'number': number,
+      if (currency != null) 'currency': currency,
     };
 }

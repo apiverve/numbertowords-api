@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_numbertowords: ^1.2.6
+  apiverve_numbertowords: ^1.2.7
 ```
 
 Then run:
@@ -34,7 +34,8 @@ void main() async {
 
   try {
     final response = await client.execute({
-      'number': 975.07
+      'number': 975.07,
+      'currency': 'USD'
     });
 
     print('Status: ${response.status}');

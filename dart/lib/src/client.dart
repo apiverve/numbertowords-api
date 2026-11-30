@@ -50,6 +50,7 @@ final _formatPatterns = {
 ///
 /// Parameters:
 /// * [number] (required) - The number to convert to words
+/// * [currency] - Currency for the currencyWords block: USD (default), CAD, AUD, NZD, EUR, GBP, INR or ZAR. INR amounts are worded in lakh and crore
 class NumbertowordsClient {
   final String apiKey;
   final String baseUrl;
@@ -58,6 +59,7 @@ class NumbertowordsClient {
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
     'number': ValidationRule(type: 'number', required: true),
+    'currency': ValidationRule(type: 'string', required: false),
   };
 
   NumbertowordsClient(this.apiKey, {
