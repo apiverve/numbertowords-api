@@ -31,7 +31,8 @@ The Number to Words API provides a simple, reliable way to integrate number to w
 async function callNumbertoWordsAPI() {
     try {
         const params = new URLSearchParams({
-            number: 975.07
+            number: 975.07,
+            currency: 'USD'
         });
 
         const response = await fetch(`https://api.apiverve.com/v1/numbertowords?${params}`, {
@@ -54,7 +55,7 @@ callNumbertoWordsAPI();
 ### Using cURL
 
 ```bash
-curl -X GET "https://api.apiverve.com/v1/numbertowords?number=975.07" \
+curl -X GET "https://api.apiverve.com/v1/numbertowords?number=975.07&currency=USD" \
   -H "x-api-key: YOUR_API_KEY_HERE"
 ```
 

@@ -18,7 +18,7 @@ def call_numbertowords_api():
     """
     try:
         # Query parameters
-        params &#x3D; {&#x27;number&#x27;: 975.07}
+        params &#x3D; {&#x27;number&#x27;: 975.07, &#x27;currency&#x27;: &#x27;USD&#x27;}
 
         headers = {
             'x-api-key': API_KEY

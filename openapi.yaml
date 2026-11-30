@@ -33,6 +33,15 @@ paths:
           required: true
           description: The number to convert to words
           example: 975.07
+        - name: currency
+          in: query
+          schema:
+            type: string
+          required: false
+          description: >-
+            Currency for the currencyWords block: USD (default), CAD, AUD, NZD,
+            EUR, GBP, INR or ZAR. INR amounts are worded in lakh and crore
+          example: USD
       responses:
         '200':
           description: Successful Response

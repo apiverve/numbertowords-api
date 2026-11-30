@@ -15,7 +15,8 @@ async function callNumbertoWordsAPI() {
   try {
     // Query parameters
     const params &#x3D; new URLSearchParams({
-            number: 975.07
+            number: 975.07,
+            currency: &#x27;USD&#x27;
         });
 
     const response = await fetch(`${API_URL}?${params}`, {
