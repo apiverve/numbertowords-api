@@ -43,7 +43,10 @@ from apiverve_numbertowords.apiClient import NumbertowordsAPIClient
 # Initialize the client with your APIVerve API key
 api = NumbertowordsAPIClient("[YOUR_API_KEY]")
 
-query = { "number": 975.07 }
+query = {
+    "number": 975.07,
+    "currency": "USD"
+}
 
 try:
     # Make the API call
@@ -81,7 +84,10 @@ Using the API client, you can perform requests to the API.
 ###### Define Query
 
 ```python
-query = { "number": 975.07 }
+query = {
+    "number": 975.07,
+    "currency": "USD"
+}
 ```
 
 ###### Simple Request
@@ -138,7 +144,10 @@ from apiverve_numbertowords.apiClient import NumbertowordsAPIClient, Numbertowor
 
 api = NumbertowordsAPIClient("[YOUR_API_KEY]")
 
-query = { "number": 975.07 }
+query = {
+    "number": 975.07,
+    "currency": "USD"
+}
 
 try:
     result = api.execute(query)
@@ -159,7 +168,10 @@ from apiverve_numbertowords.apiClient import NumbertowordsAPIClient, Numbertowor
 
 api = NumbertowordsAPIClient("[YOUR_API_KEY]")
 
-query = { "number": 975.07 }
+query = {
+    "number": 975.07,
+    "currency": "USD"
+}
 
 try:
     result = api.execute(query)
@@ -193,7 +205,10 @@ The client supports the context manager protocol for automatic resource cleanup:
 ```python
 from apiverve_numbertowords.apiClient import NumbertowordsAPIClient, NumbertowordsAPIClientError
 
-query = { "number": 975.07 }
+query = {
+    "number": 975.07,
+    "currency": "USD"
+}
 
 # Using context manager ensures proper cleanup
 with NumbertowordsAPIClient("[YOUR_API_KEY]") as api:
@@ -219,7 +234,10 @@ from apiverve_numbertowords.apiClient import NumbertowordsAPIClient
 # Enable debug mode
 api = NumbertowordsAPIClient("[YOUR_API_KEY]", debug=True)
 
-query = { "number": 975.07 }
+query = {
+    "number": 975.07,
+    "currency": "USD"
+}
 
 # Debug information will be printed to console
 result = api.execute(query)
@@ -234,7 +252,10 @@ from apiverve_numbertowords.apiClient import NumbertowordsAPIClient
 
 api = NumbertowordsAPIClient("[YOUR_API_KEY]")
 
-query = { "number": 975.07 }
+query = {
+    "number": 975.07,
+    "currency": "USD"
+}
 
 try:
     result = api.execute(query)

@@ -24,7 +24,8 @@ class ValidationError(NumbertowordsAPIClientError):
 class NumbertowordsAPIClient:
     # Validation rules for parameters (generated from schema)
     VALIDATION_RULES = {
-        "number": {"type": "number", "required": True}
+        "number": {"type": "number", "required": True},
+        "currency": {"type": "string", "required": False, "default": "USD"}
     }
 
     # Format validation patterns
