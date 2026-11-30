@@ -15,7 +15,7 @@ use APIVerve\Numbertowords\Exceptions\ValidationException;
  * @example Basic usage
  * ```php
  * $client = new Client('your_api_key');
- * $response = $client->execute(['number' => 975.07]);
+ * $response = $client->execute(['number' => 975.07, 'currency' => 'USD']);
  * print_r($response);
  * ```
  *
@@ -34,7 +34,8 @@ class Client
      * Validation rules for parameters
      */
     private const VALIDATION_RULES = [
-        'number' => ['type' => 'number', 'required' => true]
+        'number' => ['type' => 'number', 'required' => true],
+        'currency' => ['type' => 'string', 'required' => false]
     ];
 
     /**

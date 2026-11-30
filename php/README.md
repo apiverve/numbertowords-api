@@ -27,7 +27,10 @@ use APIVerve\Numbertowords\Client;
 $client = new Client('YOUR_API_KEY');
 
 // Make a request
-$response = $client->execute(['number' => 975.07]);
+$response = $client->execute([
+    'number' => 975.07,
+    'currency' => 'USD'
+]);
 
 // Print the response
 print_r($response);
@@ -42,7 +45,7 @@ use APIVerve\Numbertowords\Exceptions\APIException;
 use APIVerve\Numbertowords\Exceptions\ValidationException;
 
 try {
-    $response = $client->execute(['number' => 975.07]);
+    $response = $client->execute(['number' => 975.07, 'currency' => 'USD']);
     print_r($response['data']);
 } catch (ValidationException $e) {
     echo "Validation error: " . implode(', ', $e->getErrors());
