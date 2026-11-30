@@ -15,5 +15,11 @@ namespace APIVerve.API.NumbertoWords
         /// </summary>
         [JsonProperty("number")]
         public double Number { get; set; }
+
+        /// <summary>
+        /// Currency for the currencyWords block: USD (default), CAD, AUD, NZD, EUR, GBP, INR or ZAR. INR amounts are worded in lakh and crore
+        /// </summary>
+        [JsonProperty("currency")]
+        public string Currency { get; set; }
     }
 }

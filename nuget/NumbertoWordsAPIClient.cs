@@ -67,7 +67,8 @@ namespace APIVerve.API.NumbertoWords
         /// <summary>Validation rules for parameters</summary>
         private static readonly Dictionary<string, ValidationRule> _validationRules = new Dictionary<string, ValidationRule>
         {
-            { "number", new ValidationRule { Type = "number", Required = true } }
+            { "number", new ValidationRule { Type = "number", Required = true } },
+            { "currency", new ValidationRule { Type = "string", Required = false } }
         };
 
         /// <summary>Format validation patterns</summary>
