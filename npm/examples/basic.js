@@ -15,7 +15,8 @@ const api = new numbertowordsAPI({
 
 // Example query
 var query = {
-  number: 975.07
+  number: 975.07,
+  currency: "USD"
 };
 
 // Make the API request using callback

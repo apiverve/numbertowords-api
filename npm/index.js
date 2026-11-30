@@ -30,7 +30,7 @@ class numbertowordsWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/numbertowords';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"number":{"type":"number","required":true}};
+        this.validationRules = {"number":{"type":"number","required":true},"currency":{"type":"string","required":false,"default":"USD"}};
     }
 
     /**
