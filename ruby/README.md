@@ -78,7 +78,7 @@ client = APIVerve::Numbertowords::Client.new(
   "data": {
     "number": 975.07,
     "words": "nine hundred seventy-five point zero seven",
-    "ordinal": "nine hundred seventy-fifth point zero seven",
+    "ordinal": null,
     "numberOfDigits_numeric": 3,
     "numberOfDigits_words": "three",
     "eachNumber": [
@@ -95,7 +95,14 @@ client = APIVerve::Numbertowords::Client.new(
       "numberOfDigits_numeric": 2,
       "numberOfDigits_words": "two"
     },
-    "locale": "en-US"
+    "locale": "en-US",
+    "currencyWords": {
+      "currency": "USD",
+      "whole": "nine hundred seventy-five",
+      "cents": 7,
+      "check": "nine hundred seventy-five and 07/100",
+      "spoken": "nine hundred seventy-five dollars and seven cents"
+    }
   }
 }
 ```
