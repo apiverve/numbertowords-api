@@ -27,12 +27,13 @@ declare module '@apiverve/numbertowords' {
   interface NumbertoWordsData {
       number:                number | null;
       words:                 null | string;
-      ordinal:               null | string;
+      ordinal:               null;
       numberOfDigitsNumeric: number | null;
       numberOfDigitsWords:   null | string;
       eachNumber:            (null | string)[];
       afterDecimal:          AfterDecimal;
       locale:                null | string;
+      currencyWords:         CurrencyWords;
   }
   
   interface AfterDecimal {
@@ -40,6 +41,14 @@ declare module '@apiverve/numbertowords' {
       words:                 (null | string)[];
       numberOfDigitsNumeric: number | null;
       numberOfDigitsWords:   null | string;
+  }
+  
+  interface CurrencyWords {
+      currency: null | string;
+      whole:    null | string;
+      cents:    number | null;
+      check:    null | string;
+      spoken:   null | string;
   }
 
   export default class numbertowordsWrapper {
