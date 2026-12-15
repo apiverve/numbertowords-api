@@ -58,12 +58,13 @@ class PremiumInfo {
 class NumbertowordsData {
   num? number;
   String? words;
-  String? ordinal;
+  dynamic ordinal;
   num? numberOfDigitsNumeric;
   String? numberOfDigitsWords;
   List<String>? eachNumber;
   NumbertowordsDataAfterdecimal? afterDecimal;
   String? locale;
+  NumbertowordsDataCurrencywords? currencyWords;
 
   NumbertowordsData({
     this.number,
@@ -74,6 +75,7 @@ class NumbertowordsData {
     this.eachNumber,
     this.afterDecimal,
     this.locale,
+    this.currencyWords,
   });
 
   factory NumbertowordsData.fromJson(Map<String, dynamic> json) => NumbertowordsData(
@@ -85,6 +87,7 @@ class NumbertowordsData {
       eachNumber: (json['eachNumber'] as List?)?.cast<String>(),
       afterDecimal: json['afterDecimal'] != null ? NumbertowordsDataAfterdecimal.fromJson(json['afterDecimal']) : null,
       locale: json['locale'],
+      currencyWords: json['currencyWords'] != null ? NumbertowordsDataCurrencywords.fromJson(json['currencyWords']) : null,
     );
 }
 
@@ -106,6 +109,30 @@ class NumbertowordsDataAfterdecimal {
       words: (json['words'] as List?)?.cast<String>(),
       numberOfDigitsNumeric: json['numberOfDigits_numeric'],
       numberOfDigitsWords: json['numberOfDigits_words'],
+    );
+}
+
+class NumbertowordsDataCurrencywords {
+  String? currency;
+  String? whole;
+  num? cents;
+  String? check;
+  String? spoken;
+
+  NumbertowordsDataCurrencywords({
+    this.currency,
+    this.whole,
+    this.cents,
+    this.check,
+    this.spoken,
+  });
+
+  factory NumbertowordsDataCurrencywords.fromJson(Map<String, dynamic> json) => NumbertowordsDataCurrencywords(
+      currency: json['currency'],
+      whole: json['whole'],
+      cents: json['cents'],
+      check: json['check'],
+      spoken: json['spoken'],
     );
 }
 

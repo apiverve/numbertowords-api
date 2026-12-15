@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_numbertowords: ^1.2.7
+  apiverve_numbertowords: ^1.2.8
 ```
 
 Then run:
@@ -55,7 +55,7 @@ void main() async {
   "data": {
     "number": 975.07,
     "words": "nine hundred seventy-five point zero seven",
-    "ordinal": "nine hundred seventy-fifth point zero seven",
+    "ordinal": null,
     "numberOfDigits_numeric": 3,
     "numberOfDigits_words": "three",
     "eachNumber": [
@@ -72,7 +72,14 @@ void main() async {
       "numberOfDigits_numeric": 2,
       "numberOfDigits_words": "two"
     },
-    "locale": "en-US"
+    "locale": "en-US",
+    "currencyWords": {
+      "currency": "USD",
+      "whole": "nine hundred seventy-five",
+      "cents": 7,
+      "check": "nine hundred seventy-five and 07/100",
+      "spoken": "nine hundred seventy-five dollars and seven cents"
+    }
   }
 }
 ```
