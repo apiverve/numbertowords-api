@@ -39,7 +39,7 @@ namespace APIVerve.API.NumbertoWords
         public string Words { get; set; }
 
         [JsonProperty("ordinal")]
-        public string Ordinal { get; set; }
+        public object Ordinal { get; set; }
 
         [JsonProperty("numberOfDigits_numeric")]
         public long? NumberOfDigitsNumeric { get; set; }
@@ -55,6 +55,9 @@ namespace APIVerve.API.NumbertoWords
 
         [JsonProperty("locale")]
         public string Locale { get; set; }
+
+        [JsonProperty("currencyWords")]
+        public CurrencyWords CurrencyWords { get; set; }
     }
 
     public partial class AfterDecimal
@@ -70,6 +73,24 @@ namespace APIVerve.API.NumbertoWords
 
         [JsonProperty("numberOfDigits_words")]
         public string NumberOfDigitsWords { get; set; }
+    }
+
+    public partial class CurrencyWords
+    {
+        [JsonProperty("currency")]
+        public string Currency { get; set; }
+
+        [JsonProperty("whole")]
+        public string Whole { get; set; }
+
+        [JsonProperty("cents")]
+        public long? Cents { get; set; }
+
+        [JsonProperty("check")]
+        public string Check { get; set; }
+
+        [JsonProperty("spoken")]
+        public string Spoken { get; set; }
     }
 
     public partial class Premium
